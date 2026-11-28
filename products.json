@@ -130,6 +130,13 @@
       "img": "images/beyaz-zarafet-buket.webp",
       "desc": "Beyaz ve krem tonlarında şık karışık buket.",
       "active": true
+    },
+    {
+      "name": "Ateş Orkide",
+      "price": 1800,
+      "cat": "vazo",
+      "img": "images/01.jpg",
+      "active": true
     }
   ]
 }

@@ -137,6 +137,13 @@
       "cat": "vazo",
       "img": "images/01.jpg",
       "active": true
+    },
+    {
+      "name": "Beyaz Orkide",
+      "price": 1800,
+      "cat": "vazo",
+      "img": "images/01-2.jpg",
+      "active": true
     }
   ]
 }

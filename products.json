@@ -144,6 +144,13 @@
       "cat": "vazo",
       "img": "images/01-2.jpg",
       "active": true
+    },
+    {
+      "name": "Guzmanya",
+      "price": 1400,
+      "cat": "vazo",
+      "img": "images/01-3.jpg",
+      "active": true
     }
   ]
 }

@@ -158,6 +158,13 @@
       "cat": "buket",
       "img": "images/01-4.jpg",
       "active": true
+    },
+    {
+      "name": "Kırmızı gül",
+      "price": 1500,
+      "cat": "vazo",
+      "img": "images/01-5.jpg",
+      "active": true
     }
   ]
 }

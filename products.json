@@ -2,24 +2,24 @@
   "urunler": [
     {
       "name": "Kırmızı Aşk",
-      "price": 3000,
+      "price": 5000,
       "cat": "gul",
       "img": "images/kirmizi-ask-gul-buketi.webp",
-      "desc": "Siyah özel ambalajda bol kırmızı gül buketi. (41'li gül)",
+      "desc": "Siyah özel ambalajda kırmızı gül buketi. (41'li gül)",
       "tag": "En çok tercih edilen",
       "active": true
     },
     {
       "name": "Klasik Kırmızı Gül",
-      "price": 1750,
+      "price": 3500,
       "cat": "gul",
       "img": "images/klasik-kirmizi-gul-buketi.webp",
-      "desc": "Kraft ambalajda kırmızı güller ve beyaz detaylar. (25'li gül)",
+      "desc": "Kraft ambalajda kırmızı güller (25'li gül)",
       "active": true
     },
     {
       "name": "Mercan Neşesi",
-      "price": 850,
+      "price": 1250,
       "cat": "buket",
       "img": "images/mercan-nesesi-buket.webp",
       "desc": "Turuncu gül, pembe karanfil ve papatyalar.",
@@ -27,7 +27,7 @@
     },
     {
       "name": "Pembe Rüya",
-      "price": 1000,
+      "price": 1750,
       "cat": "buket",
       "img": "images/pembe-ruya-buket.webp",
       "desc": "Papatya, pembe gül ve mor krizantem; pembe ambalaj.",
@@ -35,7 +35,7 @@
     },
     {
       "name": "Lila Masal",
-      "price": 1000,
+      "price": 1250,
       "cat": "buket",
       "img": "images/lila-masal-buket.webp",
       "desc": "Pudra güller, lila krizantem ve okaliptüs.",
@@ -51,7 +51,7 @@
     },
     {
       "name": "Kış Masalı",
-      "price": 1250,
+      "price": 1500,
       "cat": "ozel",
       "img": "images/kis-masali-ozel-tasarim.webp",
       "desc": "Kutuda kırmızı meyveler, kozalak ve minik ayıcık.",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Bahar Esintisi",
-      "price": 1300,
+      "price": 2000,
       "cat": "buket",
       "img": "images/bahar-esintisi-buket.webp",
       "desc": "Beyaz lilyum, pembe gül ve mor krizantem.",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Dünya Özel",
-      "price": 1450,
+      "price": 2500,
       "cat": "ozel",
       "img": "images/dunya-ozel-ozel-tasarim.webp",
       "desc": "Lilyum, gül, papatya ve kuru otlarla gösterişli buket.",
@@ -77,14 +77,14 @@
     },
     {
       "name": "Lilyum Aranjman",
-      "price": 1600,
+      "price": 2500,
       "cat": "buket",
       "img": "images/lilyum-aranjman.webp",
       "active": true
     },
     {
       "name": "Mor Bahçe",
-      "price": 1150,
+      "price": 1500,
       "cat": "buket",
       "img": "images/mor-bahce-buket.webp",
       "desc": "Mor ambalajda gerbera, karanfil ve krizantem.",
@@ -92,7 +92,7 @@
     },
     {
       "name": "Gün Batımı",
-      "price": 1200,
+      "price": 2500,
       "cat": "gul",
       "img": "images/gun-batimi-gul-buketi.webp",
       "desc": "Turuncu güller ve mor krizantemler.",
@@ -100,7 +100,7 @@
     },
     {
       "name": "Yılbaşı Buketi",
-      "price": 1300,
+      "price": 1500,
       "cat": "ozel",
       "img": "images/yilbasi-buketi.webp",
       "desc": "Kurutulmuş portakal, kozalak ve kırmızı meyvelerle.",
@@ -109,7 +109,7 @@
     },
     {
       "name": "Fuşya Vazo",
-      "price": 1600,
+      "price": 2000,
       "cat": "vazo",
       "img": "images/fusya-vazo-cicek.webp",
       "desc": "Seramik vazoda pembe lilyum, gül ve yeşillikler.",
@@ -117,7 +117,7 @@
     },
     {
       "name": "Gelin Beyazı",
-      "price": 4000,
+      "price": 6000,
       "cat": "ozel",
       "img": "images/gelin-beyazi-ozel-tasarim.webp",
       "desc": "Beyaz krizantem, pudra gül ve palmiye yapraklarıyla büyük tasarım.",
@@ -125,7 +125,7 @@
     },
     {
       "name": "Beyaz Zarafet",
-      "price": 4000,
+      "price": 5500,
       "cat": "buket",
       "img": "images/beyaz-zarafet-buket.webp",
       "desc": "Beyaz ve krem tonlarında şık karışık buket.",

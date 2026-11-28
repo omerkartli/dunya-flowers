@@ -151,6 +151,13 @@
       "cat": "vazo",
       "img": "images/01-3.jpg",
       "active": true
+    },
+    {
+      "name": "Ayçiçeği ve çardak güller",
+      "price": 1200,
+      "cat": "buket",
+      "img": "images/01-4.jpg",
+      "active": true
     }
   ]
 }
